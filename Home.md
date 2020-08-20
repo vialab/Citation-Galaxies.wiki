@@ -5,8 +5,8 @@ This wiki is targeted at developers contributing to this project. Here one will 
 
 ### Built With
 
-- NodeJS
-- MongoDB
+- [Node.js](https://nodejs.org/en/)
+- [PostgreSQL](https://www.postgresql.org/)
 
 
 ### Debugging
