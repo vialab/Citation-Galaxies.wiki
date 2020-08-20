@@ -26,7 +26,36 @@ Pre-configured debugging configurations for VSCode come with the project.
 &lt;delete this line if desired, a break down of the project folder structure by directory and (important) files&gt;
 
 ### / \- Root
+<details><summary>node</summary>
+<p>
+#### The node folder is your working directory for the project
+</p>
+<ul>
+<li>
+<details><summary>backend</summary>
+#### The backend folder is your Node.js server code
+<details><summary>index.js</summary>
+</details>
+</details>
+</li>
+<li>
+<details><summary>frontend</summary>
+<details><summary>js</summary>
 
+</details>
+<details><summary>css</summary>
+
+</details>
+<details><summary>html</summary>
+
+</details>
+</details>
+</li>
+</ul>
+</details>
+<details><summary>tools</summary>
+
+</details>
 - **[example.py](http://example.py) \*\*\- Example of a python file in the project root
 
 ### /subdirectory
