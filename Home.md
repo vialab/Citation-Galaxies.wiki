@@ -23,9 +23,6 @@ Pre-configured debugging configurations for VSCode come with the project.
 
 ## Project Structure
 
-&lt;delete this line if desired, a break down of the project folder structure by directory and (important) files&gt;
-
-### / \- Root
 <details><summary>node</summary>
 <p>
 <b>The node folder is your working directory for the project</b>
@@ -125,11 +122,6 @@ This file is the new UI code.
 <details><summary>tools</summary>
 
 </details>
-- **[example.py](http://example.py) \*\*\- Example of a python file in the project root
-
-### /subdirectory
-
-&lt;explanation use this to explain where functionality is implemented from a code first point of view&gt;
 
 ## Code Supporting Key Features
 
