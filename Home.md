@@ -28,26 +28,95 @@ Pre-configured debugging configurations for VSCode come with the project.
 ### / \- Root
 <details><summary>node</summary>
 <p>
-#### The node folder is your working directory for the project
+<b>The node folder is your working directory for the project</b>
 </p>
 <ul>
 <li>
 <details><summary>backend</summary>
-#### The backend folder is your Node.js server code
+<b>The backend folder is your Node.js server code</b>
 <details><summary>index.js</summary>
+<b>Main File</b>
+<p>
+This file sets up all the routing, dotEnv, middleware (express-session), and Socket.IO.
+
+<b>Notable Info:</b>
+<ul>
+<li>SocketManager is used for two way communications to update progress bars.</li>
+<li>Express-Session is stored in the Postgres DB, it is not located in memory. Do not change that because it is necessary for horizontal scaling.</li>
+<li>Post Body is set to 50MB, we ran into issues with maxing out get param limit. Should you run into that issue convert your get request to post.</li>
+</ul>
+</p>
+</details>
+<details><summary>userRoutes.js</summary>
+<p>
+This file contains all of the user routes
+
+<b>Notable Info:</b>
+<ul>
+<li>Creation of user uses email verfication</li>
+<li>Unverified Users have their own table, if a bug happens in the verification process you will have to fix the unverified table</li>
+<li>Recommend to use pool.query instead of creating specific clients</li>
+</ul>
+</p>
+</details>
+<details><summary>api.js</summary>
+<p>
+This file contains all of the api routes
+
+<b>Notable Info:</b>
+<ul>
+<li>Heavy dependency on dataLayer.js</li>
+<li>Typical pattern for determining selected database is having the frontend send in a bool to state what database it wants to query (isPubmed)</li>
+<li>The DATA_LAYER is the singleton class to access the database</li>
+<li>If that project is being pushed for more horizontal scaling, decoupling the api routes and adding a business layer will make it extremely scalable</li>
+</ul>
+</p>
 </details>
 </details>
 </li>
 <li>
 <details><summary>frontend</summary>
 <details><summary>js</summary>
+<details><summary>front.js</summary>
+<p>
+This file is the legacy UI. It is still relevant in the current application. 
+
+<b>Notable Info:</b>
+<ul>
+<li>The home page's code resides in this file</li>
+<li>This file is global</li>
+<li>The grid, erudit timeline and search code resides in this file</li>
+</ul>
+</p>
+</details>
+<details><summary>paper.js</summary>
+<p>
+This file contains all of the code for the paper view page.
+
+<b>Notable Info:</b>
+<ul>
+<li>The page could be prone to locks due to needing a huge amount of memory</li>
+<li>The filter only applies to the in focus tab</li>
+</ul>
+</p>
+</details>
+<details><summary>newfront.js</summary>
+<p>
+This file is the new UI code.
+
+<b>Notable Info:</b>
+<ul>
+<li>The page could be prone to locks due to needing a huge amount of memory</li>
+<li>The filter only applies to the in focus tab</li>
+</ul>
+</p>
+</details>
+<details><summary>manager.js</summary>
 
 </details>
-<details><summary>css</summary>
+<details><summary>dbManager.js</summary>
 
 </details>
-<details><summary>html</summary>
-
 </details>
 </details>
 </li>
