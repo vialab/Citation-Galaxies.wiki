@@ -164,6 +164,7 @@ searchForQuery(); //this is called when the basic search is clicked on the UI
 ruleSearch(); //this is called when the rule search is clicked on the UI
 //newfront.js
 spinIconDb(); //this is called when the db icon is clicked. This sets the current database.
+snapshot(); //this is called when the camera icon is clicked.
 //dbManager.js
 //this contains the current database state. It is where all of the front end differences for pubmed and erudit reside. For example, the citation icon in the range is used for pubmed while in Erudit a T icon is used.
 ```
