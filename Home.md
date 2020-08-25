@@ -159,7 +159,13 @@ showAddRow(); //this is the function that appends another set of rules to the ru
 ```
 ![](images/toolbar.PNG)
 ```javascript
-
+//front.js
+searchForQuery(); //this is called when the basic search is clicked on the UI
+ruleSearch(); //this is called when the rule search is clicked on the UI
+//newfront.js
+spinIconDb(); //this is called when the db icon is clicked. This sets the current database.
+//dbManager.js
+//this contains the current database state. It is where all of the front end differences for pubmed and erudit reside. For example, the citation icon in the range is used for pubmed while in Erudit a T icon is used.
 ```
 
 ### &lt;same heading as Key functionality&gt;
