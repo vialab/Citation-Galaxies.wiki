@@ -125,6 +125,7 @@ This file is the new UI code.
 </details>
 
 ## Code Supporting Key Features
+## Main View
 ![](images/citation_galaxy.PNG)
 ![](images/grid.PNG)
 ![](images/rules.PNG)
