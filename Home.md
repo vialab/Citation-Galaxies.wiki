@@ -130,11 +130,36 @@ This file is the new UI code.
 ![](images/grid.PNG)
 
 ```javascript
+//front.js
 prepContainers(); // this function is responsible for clearing the grid and prepping it for new data
+drawAllYears(data): // this function is responsible for drawing the new data in the grid
 ```
 
 ![](images/rules.PNG)
+```javascript
+//manager.js
+loadData(  table_name,
+  params,
+  draw_table = true,
+  callback = undefined,
+  new_load = true); //this function is called after the rule query is returned form the server. It calls populateTable.
+
+populateTable(
+  signals,
+  name,
+  table,
+  links,
+  actions,
+  schema,
+  external_data,
+  aliases
+); //This function is responsible for drawing the rule tables
+
+showAddRow(); //this is the function that appends another set of rules to the rule table
+```
 ![](images/toolbar.PNG)
-&lt;explanation of code supporting functionality (functionality first point of view) &gt;
+```javascript
+
+```
 
 ### &lt;same heading as Key functionality&gt;
