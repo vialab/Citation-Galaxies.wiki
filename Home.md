@@ -128,6 +128,11 @@ This file is the new UI code.
 ## Main View
 ![](images/citation_galaxy.PNG)
 ![](images/grid.PNG)
+
+```javascript
+prepContainers(); // this function is responsible for clearing the grid and prepping it for new data
+```
+
 ![](images/rules.PNG)
 ![](images/toolbar.PNG)
 &lt;explanation of code supporting functionality (functionality first point of view) &gt;
