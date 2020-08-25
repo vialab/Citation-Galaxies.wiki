@@ -125,7 +125,7 @@ This file is the new UI code.
 </details>
 
 ## Code Supporting Key Features
-
+![](images/grid.PNG)
 &lt;explanation of code supporting functionality (functionality first point of view) &gt;
 
 ### &lt;same heading as Key functionality&gt;
