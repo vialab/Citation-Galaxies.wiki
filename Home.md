@@ -127,6 +127,9 @@ This file is the new UI code.
 ## Code Supporting Key Features
 ## Main View
 ![](images/citation_galaxy.PNG)
+
+## Grid
+
 ![](images/grid.PNG)
 
 ```javascript
@@ -134,6 +137,7 @@ This file is the new UI code.
 prepContainers(); // this function is responsible for clearing the grid and prepping it for new data
 drawAllYears(data): // this function is responsible for drawing the new data in the grid
 ```
+## Rules
 
 ![](images/rules.PNG)
 ```javascript
@@ -157,6 +161,8 @@ populateTable(
 
 showAddRow(); //this is the function that appends another set of rules to the rule table
 ```
+## Tool Bar
+
 ![](images/toolbar.PNG)
 ```javascript
 //front.js
