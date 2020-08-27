@@ -182,6 +182,19 @@ snapshot(); //this is called when the camera icon is clicked.
 
 ![](images/paperclick.PNG)
 
+```javascript
+drawPaperList(
+  papers,
+  all_max,
+  sentenceHits,
+  ruleHits,
+  local_norm = false
+);
+
+drawPapersByIndex(results, local_norm = false);
+
+```
+
 ## Paper Filters
 
 ![](images/paperFilter.PNG)
