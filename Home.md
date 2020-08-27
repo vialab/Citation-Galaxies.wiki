@@ -174,5 +174,9 @@ snapshot(); //this is called when the camera icon is clicked.
 //dbManager.js
 //this contains the current database state. It is where all of the front end differences for pubmed and erudit reside. For example, the citation icon in the range is used for pubmed while in Erudit a T icon is used.
 ```
+## Paper View
+
+![](images/paperview.PNG)
+
 
 ### &lt;same heading as Key functionality&gt;
