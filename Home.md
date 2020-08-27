@@ -178,5 +178,13 @@ snapshot(); //this is called when the camera icon is clicked.
 
 ![](images/paperview.PNG)
 
+## Paper Overlay
+
+![](images/paperclick.PNG)
+
+## Paper Filters
+
+![](images/paperFilter.PNG)
+
 
 ### &lt;same heading as Key functionality&gt;
