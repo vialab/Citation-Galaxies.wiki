@@ -261,9 +261,23 @@ It is important to note that the user id is constantly used with the snapshot lo
 ![](images/pubmed_meta_schema.PNG)
 ![](images/pubmed_data_schema.PNG)
 
-The arrangement of the data in the tables is for a specific purpose of reducing overhead for calculations. The search query heavily relies on analyzing the data residing in the pubmed_text tables. By moving all of the pubmed_meta and pubmed_data into their own tables it requires significantly less overhead for the searches. The meta info is used specifically in the paper view page for [filtering papers](#paper-filters) and displaying the meta information in the [paper overlay](#paper-overlay)
+The arrangement of the data in the tables is for a specific purpose of reducing overhead for calculations. The search query heavily relies on analyzing the data residing in the pubmed_text tables. By moving all of the pubmed_meta and pubmed_data into their own tables it requires significantly less overhead for the searches. The meta info is used specifically in the paper view page for [filtering papers](#paper-filters) and displaying the meta information in the [paper overlay](#paper-overlay). Furthermore, by separating the meta from the other data it is much easier to accomplish the task of filtering the papers and getting specific meta information with much less overhead. Lastly, the one caveat is when exporting the data everything has to be joined together and prepped to be downloaded. The way the database is currently setup it hinders the download process. One thing to look into in the future is some way of alleviating the overhead caused by exporting the data. The data is separated into year specific tables for the ability to use parallel processing to achieve better performance for the queries. I would highly recommend keeping the data separated into years.
 ### Erudit Tables
 ![](images/erudit_text_schema.PNG)
 ![](images/erudit_meta_schema.PNG)
 ![](images/erudit_data.PNG)
+
+The arrangement of the erudit data follows the exact same layout as Pubmed. Erudit does not need to be separated this way; however, it was done to ensure consistency between the two sets of data. If their is time the backend could be refactored to support erudit in a different database schema, although I am not sure what the benefit of that would be.
+
 ## Common Developer Questions
+
+### How do I load new pubmed data in?
+
+### How do I add new code to the frontend?
+
+### Where is the session data stored?
+
+### What information resides within the user session?
+
+### What is the purpose of using Socket.IO?
+
