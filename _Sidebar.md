@@ -10,3 +10,4 @@
   * [Paper Filters](#paper-filters)
 * [Loading Data](#loading-data)
 * [Database](#database-breakdown)
+* [Common Developer Questions](#common-developer-questions)
