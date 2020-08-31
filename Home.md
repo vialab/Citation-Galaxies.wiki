@@ -259,5 +259,7 @@ It is important to make sure that the path points to either the commercial or no
 ![](images/pubmed_meta_schema.PNG)
 ![](images/pubmed_data_schema.PNG)
 ### Erudit Tables
-
+![](images/erudit_text_schema.PNG)
+![](images/erudit_meta_schema.PNG)
+![](images/erudit_data_schema.PNG)
 ## Common Developer Questions
