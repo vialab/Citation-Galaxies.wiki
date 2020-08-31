@@ -253,6 +253,7 @@ It is important to make sure that the path points to either the commercial or no
 
 ## Database Breakdown
 
+![](images/user_schema.PNG)
 
 
 ## Common Developer Questions
