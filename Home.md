@@ -131,7 +131,7 @@ This file is the new UI code.
 ## Grid
 
 ![](images/grid.PNG)
-
+### Frontend
 ```javascript
 //front.js
 prepContainers(); // this function is responsible for clearing the grid and prepping it for new data
@@ -140,6 +140,7 @@ drawAllYears(data): // this function is responsible for drawing the new data in 
 ## Rules
 
 ![](images/rules.PNG)
+### Frontend
 ```javascript
 //manager.js
 loadData(  table_name,
@@ -164,6 +165,7 @@ showAddRow(); //this is the function that appends another set of rules to the ru
 ## Tool Bar
 
 ![](images/toolbar.PNG)
+### Frontend
 ```javascript
 //front.js
 searchForQuery(); //this is called when the basic search is clicked on the UI
@@ -181,7 +183,7 @@ snapshot(); //this is called when the camera icon is clicked.
 ## Paper Overlay
 
 ![](images/paperclick.PNG)
-
+### Frontend
 ```javascript
 drawPaperList(
   papers,
@@ -198,7 +200,7 @@ drawPapersByIndex(results, local_norm = false);
 ## Paper Filters
 
 ![](images/paperFilter.PNG)
-
+### Frontend
 ```javascript
 //newfront.js
 submitFilters(); //called on submit, invokes getFilteredPapers()
