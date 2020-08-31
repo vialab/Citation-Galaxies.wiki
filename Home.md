@@ -137,6 +137,11 @@ This file is the new UI code.
 prepContainers(); // this function is responsible for clearing the grid and prepping it for new data
 drawAllYears(data): // this function is responsible for drawing the new data in the grid
 ```
+### Backend
+```javascript
+const getGridVisualization = async (req, res);//This function can be used to get the grid view if you already have data in the user table (very useful for making new features) - const requiredInfo = { bins: {}, years: [], isPubmed: false };
+const getFilteredIDs = async (req, res);//This function will give back the ids that meet the fields that are supplied -  const requiredInfo = { fields: [], ids: [], isPubmed: false, year: 0 };    
+```
 ## Rules
 
 ![](images/rules.PNG)
@@ -162,6 +167,11 @@ populateTable(
 
 showAddRow(); //this is the function that appends another set of rules to the rule table
 ```
+### Backend
+```javascript
+const getFilterNames = async (req, res);
+const getFilteredIDs = async (req, res);
+```
 ## Tool Bar
 
 ![](images/toolbar.PNG)
@@ -175,6 +185,11 @@ spinIconDb(); //this is called when the db icon is clicked. This sets the curren
 snapshot(); //this is called when the camera icon is clicked.
 //dbManager.js
 //this contains the current database state. It is where all of the front end differences for pubmed and erudit reside. For example, the citation icon in the range is used for pubmed while in Erudit a T icon is used.
+```
+### Backend
+```javascript
+const getFilterNames = async (req, res);
+const getFilteredIDs = async (req, res);
 ```
 ## Paper View
 
@@ -196,6 +211,11 @@ drawPaperList(
 drawPapersByIndex(results, local_norm = false);
 
 ```
+### Backend
+```javascript
+const getFilterNames = async (req, res);
+const getFilteredIDs = async (req, res);
+```
 
 ## Paper Filters
 
@@ -207,6 +227,11 @@ submitFilters(); //called on submit, invokes getFilteredPapers()
 addRowToFilterForm(); //called when filter is added
 getFilterSuggestions(currentValue, filter, element); //called constantly when a filter field has new data. It is essentially the auto-complete
 getFilteredPapers();//gets the data from the server
+```
+### Backend
+```javascript
+const getFilterNames = async (req, res);
+const getFilteredIDs = async (req, res);
 ```
 ## Loading Data
 
