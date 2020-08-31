@@ -254,10 +254,12 @@ It is important to make sure that the path points to either the commercial or no
 ## Database Breakdown
 ### User Tables
 ![](images/user_schema.PNG)
+It is important to note that the user id is constantly used with the snapshot logs and the user rules. The user id is stored in their session and is readily available in any api call through req.session.userId. The user passwords are encrypted using bcrypt it is extremely important not to change that. The tables that store the user's work is named after the user's id. For example, if Arthur's id is 3 his table would be user_temp_table_3.
 ### Pubmed Tables
 ![](images/pubmed_text_schema.PNG)
 ![](images/pubmed_meta_schema.PNG)
 ![](images/pubmed_data_schema.PNG)
+The arrangement of the data in the tables is for a specific purpose of reducing overhead for calculations. The search query heavily relies on analyzing the data residing in the pubmed_text tables. By moving all of the pubmed_meta and pubmed_data into their own tables it requires significantly less overhead for the searches. The meta info is used specifically in the paper view page for [filtering papers](#paper-filters) and displaying the meta information in the [paper overlay](#paper-overlay)
 ### Erudit Tables
 ![](images/erudit_text_schema.PNG)
 ![](images/erudit_meta_schema.PNG)
