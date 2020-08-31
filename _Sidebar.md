@@ -6,4 +6,6 @@
   * [Grid Visual](#grid)
   * [Rule View](#rules)
   * [Header](#header)
-  * [Main View](#main-view)
+  * [Paper View](#paper-view)
+  * [Paper Overlay](#paper-overlay)
+  * [Paper View](#paper-view)
