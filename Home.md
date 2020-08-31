@@ -206,8 +206,8 @@ addRowToFilterForm(); //called when filter is added
 getFilterSuggestions(currentValue, filter, element); //called constantly when a filter field has new data. It is essentially the auto-complete
 getFilteredPapers();//gets the data from the server
 ```
-# Loading Data
+## Loading Data
 
-# Database Breakdown
+## Database Breakdown
 
-# Developer Common Questions
+## Developer Common Questions
