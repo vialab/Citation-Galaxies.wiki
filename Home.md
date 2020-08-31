@@ -238,8 +238,8 @@ getFilteredPapers();//gets the data from the server
 ```
 ### Backend
 ```javascript
-const getFilterNames = async (req, res);
-const getFilteredIDs = async (req, res);//This function will give back the ids that meet the fields that are supplied -  const requiredInfo = { fields: [], ids: [], isPubmed: false, year: 0 }; 
+const getFilterNames = async (req, res);//This function is used for auto-complete in the filter section of the paper view page (expected input: const requiredInfo = { filter: "", currentValue: "", ids: [], isPubmed: false, year: 0, }; )
+const getFilteredIDs = async (req, res);//This function will give back the ids that meet the fields that are supplied (expected input: const requiredInfo = { fields: [], ids: [], isPubmed: false, year: 0 };) 
 ```
 ## Loading Data
 
