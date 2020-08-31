@@ -273,6 +273,20 @@ The arrangement of the erudit data follows the exact same layout as Pubmed. Erud
 
 ### How do I load new pubmed data in?
 
+The first task is to create three new tables in the database: pubmed_meta_2021, pubmed_text_2021, pubmed_data_2021. The next step is to use the pubmed_data_loader.py and pass the directory that contains the new data in it. After the data has loaded in delete any records that don't have citations in it. 
+```sql
+delete from pubmed_text_2021 where citations_full_text_sentences is null;
+```
+Next go to statics.js and change the max_year
+
+```javascript
+//statics.js
+const STATICS = {
+    YEAR_SPAN = { min_year: 2003, max_year: 2020 },
+};
+
+```
+
 ### How do I add new code to the frontend?
 
 ### Where is the session data stored?
