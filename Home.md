@@ -205,7 +205,7 @@ const submitSnapshot = async (req, res); //takes the snapshot and puts it in the
 
 ## Paper Overlay
 
-![](images/paperclick.PNG)
+![](images/paperclickPNG.PNG)
 ### Frontend
 ```javascript
 drawPaperList(
