@@ -277,7 +277,7 @@ The first task is to create three new tables in the database: pubmed_meta_2021, 
 ```sql
 delete from pubmed_text_2021 where citations_full_text_sentences is null;
 ```
-Next go to statics.js and change the max_year
+Next go to statics.js and change the max_year.
 
 ```javascript
 //statics.js
@@ -286,10 +286,15 @@ const STATICS = {
 };
 
 ```
+Your new data is now available to be analyzed by users!
 
 ### How do I add new code to the frontend?
 
+Due to Citation Galaxy having 3 separate major version the front end has had a lot of code changed/altered/removed or added. Currently, newfront.js is your safe haven to avoid the legacy code. Add your new code to newfront.js and initialize or add your hooks in the function setupEventHandlers().
+
 ### Where is the session data stored?
+
+The session data is stored on the Postgres database. The application was developed for horizontal scaling in mind in order for this project to actually have a full scale deployment utilizing technology like AWS. Therefore, the session data must be stored in the database in order to be sync to all of the node applications in the horizontal axis. In the current deployment at the university there is 4 node.js apps running for this project. 
 
 ### What information resides within the user session?
 
