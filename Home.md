@@ -249,7 +249,10 @@ The data loader requires a path to be specified when called.
 ```console
 [zhills@gpu04 Citation-Galaxies]$ nohup python -u pubmed_data_loader.py /Pubmed/non-commercial/ &
 ```
+It is important to make sure that the path points to either the commercial or non-commercial folder in the pubmed dataset. These folders exist in the bulk download of Pubmed. The nohup will ensure you can close the terminal and it will keep running. The & at the end flushes the output buffers to ensure the print functions and errors are being put into the nohup.out file. You can track the progress of the script in the nohup.out file.
 
 ## Database Breakdown
+
+
 
 ## Common Developer Questions
