@@ -1,2 +1,2 @@
-### Quick Links
+# Quick Links
 [Database](#database-breakdown)
