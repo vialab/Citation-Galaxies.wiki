@@ -1,3 +1,4 @@
 # Quick Links
 * [Project Structure](#project-structure)
 * [Database](#database-breakdown)
+* [Key Features](#-code-supporting-key-features)
