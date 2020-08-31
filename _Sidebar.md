@@ -1,6 +1,5 @@
 # Quick Links
 * [Project Structure](#project-structure)
-* [Database](#database-breakdown)
 * [Key Features](#code-supporting-key-features)
   * [Main View](#main-view)
   * [Grid Visual](#grid)
@@ -8,4 +7,6 @@
   * [Header](#header)
   * [Paper View](#paper-view)
   * [Paper Overlay](#paper-overlay)
-  * [Paper Filters](#paper-filter)
+  * [Paper Filters](#paper-filters)
+* [Loading Data](#loading-data)
+* [Database](#database-breakdown)
