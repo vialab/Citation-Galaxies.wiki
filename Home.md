@@ -140,7 +140,8 @@ drawAllYears(data): // this function is responsible for drawing the new data in 
 ### Backend
 ```javascript
 const getGridVisualization = async (req, res);//This function can be used to get the grid view if you already have data in the user table (very useful for making new features) - const requiredInfo = { bins: {}, years: [], isPubmed: false };
-const getFilteredIDs = async (req, res);//This function will give back the ids that meet the fields that are supplied -  const requiredInfo = { fields: [], ids: [], isPubmed: false, year: 0 };    
+const ruleSearch = async (req, res); //This is the rule search api which changes the grid and updates the user table const requireInfo = {bins: {}, years: [], isPubmed: false,};
+const search = async function (req, res); //This is the search api which changes the grid and updates the user table const requireInfo = { rule: {}, bins: {}, years: [], term: "", isPubmed: false,};
 ```
 ## Rules
 
@@ -169,8 +170,13 @@ showAddRow(); //this is the function that appends another set of rules to the ru
 ```
 ### Backend
 ```javascript
-const getFilterNames = async (req, res);
-const getFilteredIDs = async (req, res);
+const deleteRuleSet = async (req, res);//deletes rulesets
+const updateRuleSet = async (req, res);//updates rulesets 
+const addRuleSet = async (req, res);//add rule sets to user table
+const loadRuleSets = async (req, res);//initial load of the rule sets
+const updateRule = async (req, res);//update specific rules
+const addRule = async (req, res);//add rules
+const loadRules = async (req, res);//load rules initially
 ```
 ## Tool Bar
 
@@ -188,8 +194,10 @@ snapshot(); //this is called when the camera icon is clicked.
 ```
 ### Backend
 ```javascript
-const getFilterNames = async (req, res);
-const getFilteredIDs = async (req, res);
+const ruleSearch = async (req, res);//searches the current database for the supplied rules (expected input: const requireInfo = { bins: {},years: [], isPubmed: false,};)
+const search = async function (req, res);//searches the current database for the term and range that is specified (expected input: const requireInfo = { rule: {}, bins: {}, years: [], term: "", isPubmed: false,};)
+const submitSnapshot = async (req, res); //takes the snapshot and puts it in the snapshot_log table (expected input: const requiredInfo = { selection: [], filters: [], img: "", info: {} }; )
+
 ```
 ## Paper View
 
@@ -213,8 +221,8 @@ drawPapersByIndex(results, local_norm = false);
 ```
 ### Backend
 ```javascript
-const getFilterNames = async (req, res);
-const getFilteredIDs = async (req, res);
+const getPapers = async (req, res); //gets the papers given the current selection in the grid view (expected input: const requiredInfo = { selections: [], rangeLeft: 0, rangeRight: 0, isPubmed: false,};)
+const getPaper = async (req, res); //gets a specific paper, this is used when a user clicks a paper and the overlay pops up with all the information (expected input: let requiredInfo = { paper_id: 0, isPubmed: false };)
 ```
 
 ## Paper Filters
@@ -231,7 +239,7 @@ getFilteredPapers();//gets the data from the server
 ### Backend
 ```javascript
 const getFilterNames = async (req, res);
-const getFilteredIDs = async (req, res);
+const getFilteredIDs = async (req, res);//This function will give back the ids that meet the fields that are supplied -  const requiredInfo = { fields: [], ids: [], isPubmed: false, year: 0 }; 
 ```
 ## Loading Data
 
