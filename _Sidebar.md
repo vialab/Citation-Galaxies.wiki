@@ -3,7 +3,7 @@
 * [Database](#database-breakdown)
 * [Key Features](#code-supporting-key-features)
   * [Main View](#main-view)
-  * [Main View](#main-view)
+  * [Grid Visual](#grid)
   * [Main View](#main-view)
   * [Main View](#main-view)
   * [Main View](#main-view)
