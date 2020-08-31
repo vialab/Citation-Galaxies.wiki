@@ -8,4 +8,4 @@
   * [Header](#header)
   * [Paper View](#paper-view)
   * [Paper Overlay](#paper-overlay)
-  * [Paper View](#paper-view)
+  * [Paper Filters](#paper-filter)
