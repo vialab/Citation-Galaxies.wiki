@@ -147,7 +147,19 @@ This file is responsible for holding the different state each database needs. If
 </ul>
 </details>
 <details><summary>tools</summary>
+<p>
+This folder contains all of the python scripts necessary to load in new data.
+</p>
+<details><summary>pubmed_data_loader.py</summary>
+<p>
+This file is responsible for loading data into the database
 
+<b>Notable Info:</b>
+<ul>
+<li>when call this script make sure to pass the path to the data</li>
+</ul>
+</p>
+</details>
 </details>
 
 ## Code Supporting Key Features
