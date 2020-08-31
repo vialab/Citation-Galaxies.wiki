@@ -243,6 +243,13 @@ const getFilteredIDs = async (req, res);//This function will give back the ids t
 ```
 ## Loading Data
 
+The pubmed data can be loaded in using pubmed_data_loader.py.
+The data loader requires a path to be specified when called.
+### Example
+```console
+[zhills@gpu04 Citation-Galaxies]$ nohup python -u pubmed_data_loader.py /Pubmed/non-commercial/ &
+```
+
 ## Database Breakdown
 
 ## Common Developer Questions
