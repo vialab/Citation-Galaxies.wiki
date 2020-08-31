@@ -68,6 +68,19 @@ This file contains all of the api routes
 </ul>
 </p>
 </details>
+<details><summary>dataLayer.js</summary>
+<p>
+This file is responsible for interacting with the database.
+
+<b>Notable Info:</b>
+<ul>
+<li>There are three classes ExportData, Pubmed, Erudit</li>
+<li>ExportData is reponsible for exporting the results so the user can download them</li>
+<li>Pubmed and Erudit have the exact same function signatures in order to be interchangeable</li>
+<li>would be a good idea to add a businessLayer.js for extra separation of concern</li>
+</ul>
+</p>
+</details>
 </details>
 </li>
 <li>
@@ -108,10 +121,25 @@ This file is the new UI code.
 </p>
 </details>
 <details><summary>manager.js</summary>
+<p>
+This file deals with all of the rule forms.
 
+<b>Notable Info:</b>
+<ul>
+<li>Legacy</li>
+<li>This file does a lot of appending html to the DOM</li>
+</ul>
+</p>
 </details>
 <details><summary>dbManager.js</summary>
+<p>
+This file is responsible for holding the different state each database needs. If more features are added you will have to put the new state inside this file.
 
+<b>Notable Info:</b>
+<ul>
+<li>isPubmed is a vital boolean to the frontend that resides in this file</li>
+</ul>
+</p>
 </details>
 </details>
 </details>
