@@ -5,5 +5,5 @@
   * [Main View](#main-view)
   * [Grid Visual](#grid)
   * [Rule View](#rules)
-  * [Header](#toolbar)
+  * [Header](#header)
   * [Main View](#main-view)
