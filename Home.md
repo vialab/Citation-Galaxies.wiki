@@ -178,7 +178,7 @@ const updateRule = async (req, res);//update specific rules
 const addRule = async (req, res);//add rules
 const loadRules = async (req, res);//load rules initially
 ```
-## Tool Bar
+## Header
 
 ![](images/toolbar.PNG)
 ### Frontend
