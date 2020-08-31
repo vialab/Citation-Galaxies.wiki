@@ -212,4 +212,4 @@ getFilteredPapers();//gets the data from the server
 
 ## Database Breakdown
 
-## Developer Common Questions
+## Common Developer Questions
